@@ -1,0 +1,20 @@
+{
+  "name": "vue-rtl-store",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A bilingual (English / Arabic) e-commerce storefront in Vue 3 with full RTL mirroring and locale-aware pricing.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vue-i18n": "^9.13.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0"
+  }
+}
